@@ -1,6 +1,6 @@
 # Runtime deps
 diagrams>=0.24.4
-mcp[cli]>=1.11.0
+mcp[cli]>=1.27.0
 pydantic>=2.10.6
 bandit>=1.7.5
 # Security-related minimums
