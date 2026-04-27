@@ -1,7 +1,7 @@
 # Runtime deps
 diagrams>=0.24.4
 mcp[cli]>=1.11.0
-pydantic>=2.10.6
+pydantic>=2.13.3
 bandit>=1.7.5
 # Security-related minimums
 setuptools>=78.1.1 # Fixes CVE-2025-47273
